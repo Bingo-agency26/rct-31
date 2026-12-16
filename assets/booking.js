@@ -27,7 +27,7 @@
   recap+='\n\nMerci de me confirmer votre disponibilité, les modalités de prise en charge et le tarif. Cette demande ne constitue pas une réservation confirmée.';
   try {
   await window.RCT31Email.send({...request,request_type:'Demande de trajet',name:request.customer_name,from_name:request.customer_name,email:request.customer_email,reply_to:request.customer_email,phone:request.customer_phone,title:'Demande de trajet RCT31',message:recap});
-  status.textContent='Votre demande a bien été envoyée. René vous recontactera pour confirmer le tarif et la disponibilité.';
+  status.textContent='Votre demande a bien été envoyée. M. Fuoco vous recontactera pour confirmer le tarif et la disponibilité.';
   document.querySelector('#result').textContent=recap;
   document.querySelector('#send-whatsapp').href='https://wa.me/33688793683?text='+encodeURIComponent(recap);
   result.hidden=false;document.querySelector('#result-title').focus({preventScroll:true});result.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
